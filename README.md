@@ -1,4 +1,4 @@
 <div align="center">
 
 
-<img width="2000" height="2000" alt="Image" src="https://github.com/user-attachments/assets/f669ac7a-b09c-4299-9e07-dda883a764c6" />
+<img width="600" height="600" alt="Untitled80_20261219195159" src="https://github.com/user-attachments/assets/42b87168-eef9-4358-9765-8b43b2532f58" />
